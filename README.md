@@ -136,4 +136,46 @@ Explore the project demonstration and understand the analysis workflow, visualiz
 
 **Demo Video:** Check the `Demo Video` folder in this repository.
 
-## 💡
+## 💡 Future Enhancements
+
+- Develop additional interactive Tableau dashboards.
+- Explore advanced statistical analysis.
+- Compare dietary patterns across student groups.
+- Improve nutritional data visualization.
+- Introduce predictive analytics for dietary pattern exploration.
+- Expand the analysis using additional survey data.
+
+## 📚 Skills Demonstrated
+
+- Data Analytics
+- Data Cleaning and Preparation
+- Exploratory Data Analysis (EDA)
+- Tableau Dashboard Development
+- Data Visualization
+- Survey Data Analysis
+- Analytical Thinking
+- Data-Driven Decision Making
+- Insight Generation
+
+## 👩‍💻 About the Developer
+
+**Gowri Priya**
+
+Aspiring Data Analyst and Full Stack Developer interested in Python programming, SQL, data analytics, Tableau, and building practical technology solutions.
+
+This project represents my practical learning experience in data analysis, visualization, and converting data into meaningful insights.
+
+## 🤝 Connect With Me
+
+- **GitHub:** [@gowripriya521](https://github.com/gowripriya521)
+- **LinkedIn:** [Gaddam Gowri Priya](https://www.linkedin.com/in/gaddam-gowripriya/)
+
+---
+
+<p align="center">
+  <b>Turning Data into Insights, Insights into Better Decisions 📊</b>
+</p>
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
