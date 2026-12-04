@@ -1,7 +1,7 @@
 # 🥗 Comprehensive Analysis and Dietary Strategies with Tableau
 ### A College Food Choices Case Study
 
-<p align="center">
+<p align="center">                    
   <b>Data Analytics • Tableau • Data Visualization • Student Wellness</b>
 </p>
 
