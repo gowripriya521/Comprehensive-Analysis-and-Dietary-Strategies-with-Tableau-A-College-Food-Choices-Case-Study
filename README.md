@@ -4,7 +4,7 @@
 <p align="center">                    
   <b>Data Analytics • Tableau • Data Visualization • Student Wellness</b>
 </p>
-
+                   
 <p align="center">
   An exploratory data analytics project focused on understanding college students' food choices, eating patterns, nutritional habits, and lifestyle factors to identify insights and propose data-driven dietary strategies.
 </p>
